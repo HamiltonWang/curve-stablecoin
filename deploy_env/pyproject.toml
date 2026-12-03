@@ -8,7 +8,7 @@ packages = []
 
 [tool.poetry.dependencies]
 python = ">=3.10,<4"
-vyper = "0.3.9"
+vyper = "0.4.3rc1"
 poetry = "1.5.1"
 python-dotenv = "^1.0.0"
 eth-ape = "^0.6.15"
